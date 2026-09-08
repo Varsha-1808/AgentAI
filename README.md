@@ -1,4 +1,4 @@
-# 🚀 CareerPilot AI
+🚀 CareerPilot AI
 
 **Agentic AI Career Guidance and Opportunity Management Platform**
 
